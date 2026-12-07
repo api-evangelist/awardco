@@ -66,22 +66,29 @@
 
 Awardco is an all-in-one employee recognition, rewards, and engagement platform built around a global rewards marketplace that includes a native Amazon Business integration, gift cards, service awards, and swag. Awardco exposes a documented public REST API at https://api.awardco.com/api for administrators and integration partners - callers authenticate with a permission-scoped API key passed as a request header, all responses are JSON with a success flag, and all timestamps are ISO 8601. The API is not open self-serve - it is gated behind an Awardco account and the API Key Management permission, and partners additionally send an X-Partner-Id header. Documented capabilities cover user provisioning (create, import, reset password), recognizing employees and awarding points, and retrieving or scheduling reports. Awardco also ships prebuilt HRIS, SSO/SAML, Slack, and Microsoft Teams integrations plus Awardco Connect for custom flows. Exact request and response schemas for individual methods are not published on the open web, so the API surfaces below are modeled from Awardco's public documentation and help center rather than a released OpenAPI definition.
 
-**Areas:** Employee Recognition · Rewards · Engagement · Human Resources · Incentives · Points · Loyalty & Incentives
+**Areas:** Employee Recognition · Rewards · Engagement · Human Resources · Incentives · Points · Loyalty & Incentives · Software-as-a-Service · Employee Engagement · Recognition
 
 ## Awardco on APIs.io
 
 Everything profiled for Awardco is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/awardco/](https://apis.io/providers/awardco/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
 - [Awardco Users API](https://apis.io/apis/awardco/awardco-users-api/) — Provision and manage employees in an Awardco instance. Awardco's public documentation names Create User, Import Users (bulk), and Reset User Password…
 - [Awardco Recognition API](https://apis.io/apis/awardco/awardco-recognition-api/) — Programmatically recognize employees and issue recognition tied to an organization's programs and values. Awardco documents that API keys with the…
 - [Awardco Points and Awards API](https://apis.io/apis/awardco/awardco-points-api/) — Award, adjust, and reconcile employee point balances that fund redemptions in Awardco's rewards marketplace (Amazon Business, gift cards, swag, and service…
 - [Awardco Reporting API](https://apis.io/apis/awardco/awardco-reporting-api/) — Retrieve reporting data and program activity over REST. Awardco documents that reporting templates can be exported to CSV or scheduled to send via its REST…
+- [Awardco API](https://apis.io/apis/awardco/awardco-api/) — Awardco API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Awardco Webhooks](https://apis.io/asyncapis/awardco/awardco-webhooks/)
 
 #### MCP servers (1)
 
@@ -89,10 +96,17 @@ Model Context Protocol servers that expose the API to agents.
 
 - [awardco](https://apis.io/servers/awardco/awardco/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Awardco API Rules](https://apis.io/rules/awardco/awardco-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Awardco Authentication](https://apis.io/security/awardco/awardco-authentication/)
 - [Awardco Domain Security](https://apis.io/security/awardco/awardco-domain-security/)
 
 #### Plans and pricing (1)
@@ -119,11 +133,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.awardco.com)
 - [Documentation](https://code.awardco.com/api)
+- [Pricing](https://www.awardco.com/plans)
+- [Support](https://help.awardco.com)
 - [Blog](https://www.awardco.com/blog)
+- [Trust centre](https://trust.awardco.com)
+- [Privacy policy](https://www.awardco.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 11.4** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 11.4** — emerging · rubric 0.26.0 · scored 2026-11-02
 
 | Facet | Score |
 |---|---|
@@ -159,6 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
 
 **Regulatory alignment 11.8** — Employment & Payroll
 
